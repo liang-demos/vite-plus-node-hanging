@@ -1,0 +1,17 @@
+{
+  "name": "vite-plus-node-hanging",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "get-command": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1",
+  "dependencies": {
+    "tinyexec": "^0.3.2"
+  }
+}
